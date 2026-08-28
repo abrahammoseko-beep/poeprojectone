@@ -44,11 +44,18 @@ public class RegistrationNGTest {
         System.out.println("checkUserName");
         String username = "_";
         Registration instance = new Registration();
-        boolean expResult = false;
+        boolean expResult = true;
         boolean result = instance.checkUserName(username);
         assertEquals(result, expResult);
         // TODO review the generated test code and remove the default call to fail.
-     
+    } 
+     public void testCheckUserName_Invalid() {
+        System.out.println("checkUserName");
+        String username = "@";
+        Registration instance = new Registration();
+        boolean expResult = false;
+        boolean result = instance.checkUserName(username);
+        assertEquals(result, expResult);
     }
 
     /**
@@ -57,13 +64,20 @@ public class RegistrationNGTest {
     @Test
     public void testCheckPasswordComplexity() {
         System.out.println("checkPasswordComplexity");
-        String password = "Ab_hm";
+        String password = "@Abraham01";
         Registration instance = new Registration();
         boolean expResult = true;
         boolean result = instance.checkPasswordComplexity(password);
         assertEquals(result, expResult);
+    }    
         // TODO review the generated test code and remove the default call to fail.
-       
+      public void testCheckPasswordComplexity_Invalid() {
+        System.out.println("checkPasswordComplexity");
+        String password = "@Abrah";
+        Registration instance = new Registration();
+        boolean expResult = false;
+        boolean result = instance.checkPasswordComplexity(password);
+        assertEquals(result, expResult);  
     }
 
     /**
@@ -72,13 +86,20 @@ public class RegistrationNGTest {
     @Test
     public void testCheckCellPhoneNumber() {
         System.out.println("checkCellPhoneNumber");
-        String cellphone = "+2788693576";
+        String cellphone = "+27788693576";
         Registration instance = new Registration();
-        boolean expResult = false;
+        boolean expResult = true;
         boolean result = instance.checkCellPhoneNumber(cellphone);
         assertEquals(result, expResult);
         // TODO review the generated test code and remove the default call to fail.
-        
+    }
+    public void testCheckCellPhoneNumber_Invalid() {
+        System.out.println("checkCellPhoneNumber");
+        String cellphone = "0788693576";
+        Registration instance = new Registration();
+        boolean expResult = false;
+        boolean result = instance.checkCellPhoneNumber(cellphone);
+        assertEquals(result, expResult);    
     }
 
     /**
@@ -93,7 +114,7 @@ public class RegistrationNGTest {
     String password = "Abraham01@@";
     String cellphone = "+27788693576";
     Registration instance = new Registration();
-    String expResult = "Registration was a success";
+    String expResult = "Username successfully captured. Password successfully captured. Cellphone number successfully added. ";
     String result = instance.registerUser(firstName, lastName, username, password, cellphone);
     assertEquals(result, expResult);
         // TODO review the generated test code and remove the default call to fail.
