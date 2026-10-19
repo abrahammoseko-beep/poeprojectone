@@ -3,9 +3,11 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/src/poepartone/Registration.java</file>
+            <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/src/poepartone/Message.java</file>
             <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/src/poepartone/PoePartOne.java</file>
+            <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/test/poepartone/MessageNGTest.java</file>
             <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/src/poepartone/Login.java</file>
+            <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/src/poepartone/Registration.java</file>
             <file>file:/C:/Users/Student/Documents/NetBeansProjects/PoePartOne/test/poepartone/RegistrationNGTest.java</file>
         </group>
     </open-files>
